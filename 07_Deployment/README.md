@@ -49,3 +49,20 @@ After completing this module, a team should understand how to deploy a web appli
 ## Final Goal
 
 Make the project accessible, functional, and ready for real-world demonstration.
+
+## Production Engineering Concepts
+
+During deployment, evaluate the production engineering concepts required to run the application reliably.
+
+Consider:
+
+- **Reverse Proxy:** Manage incoming requests and route them to backend services.
+- **Docker:** Package applications and dependencies into containers.
+- **Kubernetes:** Orchestrate containers when the system requires it.
+- **CI/CD:** Automate application builds, tests and deployment.
+- **Load Balancing:** Distribute traffic across multiple application instances.
+- **API Gateway:** Manage access to multiple backend services.
+
+Refer to the central [Production Engineering Concepts](../PRODUCTION_ENGINEERING_CONCEPTS.md) document for explanations.
+
+**Remember:** Do not introduce complex infrastructure into a small MVP without a real requirement.

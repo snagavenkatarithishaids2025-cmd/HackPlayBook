@@ -69,3 +69,20 @@ After studying this module, developers should be able to:
 ## Final Goal
 
 Build applications that are not only functional but also tested, reliable, secure and ready for real-world demonstration.
+
+## Production Engineering Concepts
+
+During testing and validation, verify whether the production engineering mechanisms used in the project work correctly.
+
+Consider testing:
+
+- **Rate Limiting:** Verify that excessive requests are controlled.
+- **Caching:** Check whether cached data is returned correctly and updated when necessary.
+- **Load Balancing:** Verify that requests are distributed correctly across application instances.
+- **CI/CD:** Ensure automated tests run before changes are delivered.
+- **Circuit Breaker:** Verify that the application handles repeated failures from external services.
+- **Docker:** Check that the application runs correctly inside its container.
+
+Refer to the central [Production Engineering Concepts](../PRODUCTION_ENGINEERING_CONCEPTS.md) document for explanations.
+
+**Remember:** Only test mechanisms that the project actually implements.

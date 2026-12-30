@@ -93,3 +93,17 @@ At the end of this module, the team should have:
 Convert the validated problem and requirements into a practical technical blueprint that guides development.
 
 **Important:** Architecture should support the problem-solving strategy. It should not introduce unnecessary complexity.
+
+## Production Engineering Concepts
+
+Before finalising the system architecture, review the relevant concepts in the central [Production Engineering Concepts](../PRODUCTION_ENGINEERING_CONCEPTS.md) reference.
+
+Consider concepts such as:
+
+- Caching
+- Load Balancing
+- Reverse Proxy
+- API Gateway
+- Service Discovery
+
+Choose only the concepts that solve an actual requirement of the project.

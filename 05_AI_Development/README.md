@@ -71,3 +71,18 @@ After studying this module, developers should be able to:
 ## Final Goal
 
 Build software faster using AI while preserving correctness, maintainability, security and engineering discipline.
+
+## Production Engineering Concepts
+
+During development, consider the following concepts when they are relevant to the project:
+
+- **Rate Limiting:** Control excessive requests to backend APIs.
+- **Caching:** Avoid repeatedly fetching or processing the same data.
+- **CI/CD:** Automate testing and software delivery.
+- **Docker:** Maintain consistent development and runtime environments.
+- **API Gateway:** Manage communication between multiple backend services.
+- **Circuit Breaker:** Handle repeated failures from external services.
+
+Refer to the central [Production Engineering Concepts](../PRODUCTION_ENGINEERING_CONCEPTS.md) document for explanations.
+
+**Remember:** Understand the requirement before choosing a tool or implementing a concept.
